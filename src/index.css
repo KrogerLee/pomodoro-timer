@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+/* 全局：字体抗锯齿 */
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* 干掉所有按钮的浏览器默认焦点蓝框 */
+button,
+button:focus,
+button:focus-visible,
+[role="button"]:focus,
+[role="button"]:focus-visible {
+  outline: none !important;
+  box-shadow: none !important;
+  -webkit-appearance: none;
+}
+
+/* 选中文字颜色 */
+::selection {
+  background: rgba(255, 149, 0, 0.3);
+}

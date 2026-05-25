@@ -1,0 +1,10 @@
+node_modules/
+dist/
+dist-electron/
+.vite/
+*.log
+.env
+.env.*
+!.env.example
+__pycache__/
+.claude/settings.local.json
